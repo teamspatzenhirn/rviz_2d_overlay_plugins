@@ -2,6 +2,12 @@
 Changelog for package rviz_2d_overlay_plugins
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+* Respect RViz Camera visibility for 2D overlays for newer distros than Humble (`#31 <https://github.com/teamspatzenhirn/rviz_2d_overlay_plugins/issues/31>`_)
+* Export the dependencies of the exported target (`#32 <https://github.com/teamspatzenhirn/rviz_2d_overlay_plugins/issues/32>`_)
+* Contributors: Dhruv Patel, Emre Karincali, Lennart Reiher
+
 1.4.2 (2026-07-31)
 ------------------
 * Fix Qt Widgets linkage for display plugins (`#28 <https://github.com/teamspatzenhirn/rviz_2d_overlay_plugins/issues/28>`_)
